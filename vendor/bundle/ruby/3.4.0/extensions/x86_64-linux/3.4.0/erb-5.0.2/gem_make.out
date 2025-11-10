@@ -1,0 +1,19 @@
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+/home/anas/.local/share/mise/installs/ruby/3.4.6/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-fm54ym sitelibdir\=./.gem.20251109-9369-fm54ym clean
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-fm54ym sitelibdir\=./.gem.20251109-9369-fm54ym
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-fm54ym sitelibdir\=./.gem.20251109-9369-fm54ym install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20251109-9369-fm54ym/erb
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/erb-5.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-fm54ym sitelibdir\=./.gem.20251109-9369-fm54ym clean

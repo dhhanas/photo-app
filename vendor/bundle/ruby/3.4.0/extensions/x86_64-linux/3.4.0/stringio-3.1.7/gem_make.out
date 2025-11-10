@@ -1,0 +1,19 @@
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+/home/anas/.local/share/mise/installs/ruby/3.4.6/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-jnkwap sitelibdir\=./.gem.20251109-9369-jnkwap clean
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-jnkwap sitelibdir\=./.gem.20251109-9369-jnkwap
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-jnkwap sitelibdir\=./.gem.20251109-9369-jnkwap install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20251109-9369-jnkwap
+
+current directory: /home/anas/photo-app/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.7/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251109-9369-jnkwap sitelibdir\=./.gem.20251109-9369-jnkwap clean
